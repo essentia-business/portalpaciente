@@ -1,6 +1,8 @@
 {
   "name": "essentia-paciente-desktop",
   "version": "1.0.0",
+  "description": "App do paciente do Essentia Clinical Center",
+  "author": "Essentia Clinical Center <ti@essentiabusiness.com>",
   "main": "main.js",
   "scripts": { "dist": "electron-builder --win nsis --publish never" },
   "build": {
