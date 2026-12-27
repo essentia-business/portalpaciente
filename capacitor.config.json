@@ -1,0 +1,6 @@
+{
+  "appId": "com.essentia.paciente",
+  "appName": "Essentia Paciente",
+  "webDir": "www",
+  "server": { "url": "https://psi.essentiabusiness.com/portal", "cleartext": false, "androidScheme": "https" }
+}
